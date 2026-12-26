@@ -9,7 +9,7 @@
 </p>
 
 <p align="left">
-  <img alt="Full-Stack Engineer, crypto payments and banking, 3+ years of experience" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&left=true&vCenter=true&width=600&lines=Full-Stack+Engineer;Crypto+payments+%26+banking;3%2B+years+of+experience"/>
+  <img alt="Full-Stack Engineer, crypto payments and banking, 4+ years of experience" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&left=true&vCenter=true&width=600&lines=Full-Stack+Engineer;Crypto+payments+%26+banking;4%2B+years+of+experience"/>
 </p>
 
 ### 🛠 Tech
@@ -23,8 +23,8 @@
 - **Neo**, Full-Stack Engineer (06/2026 – Present): super app that combines crypto and banking, about 10,000 users
 - **Syntlex**, Full-Stack Engineer (08/2025 – 06/2026): ticket platforms [kassir.kg](https://kassir.kg), [ticket.kg](https://ticket.kg) and [showgo.uz](https://showgo.uz)
 - **Uniseller**, Full-Stack Developer (04/2025 – 09/2025): [uniseller.io](https://uniseller.io) and a Chrome extension for image-based product search
-- **U-1 Studio**, Full-Stack Developer (07/2024 – 03/2025)
-- **SIROCA Technology**, Frontend Developer Intern (09/2023 – 06/2024): custom internal CRM
+- **U-1 Studio**, Full-Stack Developer (03/2024 – 03/2025)
+- **SIROCA Technology**, Frontend Developer Intern (09/2022 – 01/2024): custom internal CRM
 
 ### 🚀 Projects
 
