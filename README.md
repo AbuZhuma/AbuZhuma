@@ -20,7 +20,7 @@
 
 ### 💼 Experience
 
-- **Neo**, Full-Stack Engineer (06/2026 – Present): super app that combines crypto and banking, about 10,000 users
+- **Neo**, Full-Stack Engineer (06/2026 – Present): super app that combines crypto and banking
 - **Syntlex**, Full-Stack Engineer (08/2025 – 06/2026): ticket platforms [kassir.kg](https://kassir.kg), [ticket.kg](https://ticket.kg) and [showgo.uz](https://showgo.uz)
 - **Uniseller**, Full-Stack Developer (04/2025 – 09/2025): [uniseller.io](https://uniseller.io) and a Chrome extension for image-based product search
 - **U-1 Studio**, Full-Stack Developer (03/2024 – 03/2025)
