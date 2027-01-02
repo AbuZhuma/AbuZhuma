@@ -1,4 +1,4 @@
-<h1 align="left">Abdyrahman Zhumagulov</h1>
+<h1 align="left">Abdyrahman Dzhumagulov</h1>
 <h3 align="left">Full-Stack Engineer (Node.js / TypeScript / Rust) | Researcher at The Artificial Brain</h3>
 
 <p align="left">
